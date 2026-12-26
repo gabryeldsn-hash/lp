@@ -13,7 +13,6 @@
     opcoes: [
       { label: 'Minha marca parece amadora / não passa confiança', key: 'Identidade' },
       { label: 'Tenho gente me vendo, mas quase ninguém compra', key: 'Conversao' },
-      { label: 'Meu Instagram está parado e sem cara própria', key: 'Presenca' },
       { label: 'Vou lançar algo e não tenho material pronto', key: 'Lancamento' }
     ]
   };
@@ -36,15 +35,6 @@
       q3: { pergunta: 'O que você mais quer destravar?', opcoes: ['Mais vendas no automático', 'Passar mais profissionalismo', 'Parar de responder tudo na mão'] },
       diagnostico: 'Você já tem atenção — falta uma página de vendas estruturada pra transformar essa atenção em cliente.',
       servico: 'Landing / Página de vendas'
-    },
-    Presenca: {
-      nome: 'Presença',
-      dor: 'meu Instagram estar parado e sem cara própria',
-      gatilho: 'Um perfil parado passa a impressão de que a marca também está — e o cliente vai pro concorrente que aparece.',
-      q2: { pergunta: 'Como está seu conteúdo hoje?', opcoes: ['Posto quando dá tempo', 'Tenho ideias mas não sei aplicar', 'Está totalmente parado'] },
-      q3: { pergunta: 'O que te seguraria de crescer nos próximos 30 dias?', opcoes: ['Falta de identidade visual', 'Falta de constância', 'Falta de estratégia'] },
-      diagnostico: 'Sua marca precisa de Social Media com identidade e ritmo pra voltar a ser lembrada — e escolhida.',
-      servico: 'Social Media'
     },
     Lancamento: {
       nome: 'Lançamento',
