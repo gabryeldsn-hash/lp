@@ -332,7 +332,18 @@
   copia.setAttribute('aria-hidden', 'true');
   copia.querySelectorAll('button').forEach(function (b) { b.tabIndex = -1; });
   set.parentNode.appendChild(copia);
+  // o primeiro depoimento abre inteiro na tela: no computador em segundo lugar (fora da borda esfumada), no celular na frente
+  var card1 = set.querySelector('.rv').offsetWidth + 24;
+  var recuo = innerWidth < 768 ? 12 : card1;
+  rail.style.setProperty('--rv-ini', (-80 * (1 - recuo / set.offsetWidth)).toFixed(3) + 's');
   rail.classList.add('is-on');
+  // só começa a andar quando a pessoa chega aqui, e espera 6 s pra dar tempo de ler
+  var olho = new IntersectionObserver(function (e) {
+    if (!e[0].isIntersecting) return;
+    olho.disconnect();
+    setTimeout(function () { rail.classList.add('anda'); }, 6000);
+  }, { threshold: 0.35 });
+  olho.observe(rail);
 
   rail.addEventListener('click', function (e) {
     var b = e.target.closest('.rv-lang');
